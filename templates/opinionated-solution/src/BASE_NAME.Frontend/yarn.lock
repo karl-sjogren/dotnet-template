@@ -1880,7 +1880,7 @@ __metadata:
     "@vitest/eslint-plugin": "npm:^1.6.28"
     "@vitest/ui": "npm:^5.1.2"
     autoprefixer: "npm:^10.7.1"
-    cssnano: "npm:^10.0.0"
+    cssnano: "npm:^10.0.1"
     eslint: "npm:^10.16.0"
     eslint-plugin-compat: "npm:^7.0.2"
     eslint-plugin-jsdoc: "npm:^65.7.1"
@@ -2383,6 +2383,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"caniuse-lite@npm:^1.0.30001829":
+  version: 1.0.30001830
+  resolution: "caniuse-lite@npm:1.0.30001830"
+  checksum: 10/e5e5e002c58fe2d65b44c673db17f8178c8036ea58383f4a0aec18c7270a9c7d313aa30a6ff7d4f528464f41fc52a2e1cd643894623db31b06d01933c2612af5
+  languageName: node
+  linkType: hard
+
 "chai@npm:^6.3.0":
   version: 6.3.0
   resolution: "chai@npm:6.3.0"
@@ -2650,18 +2657,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cssnano@npm:^10.0.0":
-  version: 10.0.0
-  resolution: "cssnano@npm:10.0.0"
+"cssnano@npm:^10.0.1":
+  version: 10.0.1
+  resolution: "cssnano@npm:10.0.1"
   dependencies:
     "@colordx/core": "npm:^7.5.0"
     "@csstools/css-tokenizer": "npm:^4.0.3"
     browserslist: "npm:^4.29.6"
-    caniuse-lite: "npm:^1.0.30001828"
+    caniuse-lite: "npm:^1.0.30001829"
     postcss-calc: "npm:^11.3.0"
   peerDependencies:
-    postcss: ^8.5.29
-  checksum: 10/3c526208c9c603ea26bb6b4088bf61e3bc9a771c280d188e72d68fd7b4258297ce557985b16f86476be880d00d8fc451fb7e29f029b049609366d0c20e01424e
+    postcss: ^8.5.34
+  checksum: 10/ce4ed8dc54d86e647ca5ac53ad8fe962ff78fed9975d1af103fe7b3e3cfac7c2f8c9094c0d95dcb5b894b0d9d7940f78aec1b250b8c7fb4007287b9396f89dcc
   languageName: node
   linkType: hard
 
