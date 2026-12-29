@@ -368,16 +368,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@es-joy/jsdoccomment@npm:~1.2.7":
-  version: 1.2.8
-  resolution: "@es-joy/jsdoccomment@npm:1.2.8"
+"@es-joy/jsdoccomment@npm:~1.2.13":
+  version: 1.2.14
+  resolution: "@es-joy/jsdoccomment@npm:1.2.14"
   dependencies:
     "@types/estree": "npm:^1.0.11"
     "@typescript-eslint/types": "npm:^8.74.0"
     comment-parser: "npm:1.4.11"
     esquery: "npm:^1.7.0"
     jsdoc-type-pratt-parser: "npm:~9.5.1"
-  checksum: 10/8e9e4828018429fe009f4e747f75b3d0a02281c3d8bb30618260d56e15ff1e0e0f543387f3edaa302f7af2d3f507576d661406d7dba5525628e6818bb8c92ea0
+  checksum: 10/fec2baee9b92637fc610db445022c9f8d93dab234aa8fe18b08dbbb5237aafef950f283de5964ed44481a8ac3c314e979c3604bcf2b71a3fbfb8f412cd53bf65
   languageName: node
   linkType: hard
 
@@ -1895,7 +1895,7 @@ __metadata:
     cssnano: "npm:^10.2.0"
     eslint: "npm:^10.17.0"
     eslint-plugin-compat: "npm:^7.0.2"
-    eslint-plugin-jsdoc: "npm:^65.8.0"
+    eslint-plugin-jsdoc: "npm:^65.10.3"
     eslint-plugin-testing-library: "npm:^7.16.3"
     jsdom: "npm:^31.0.1"
     jsdom-testing-mocks: "npm:^1.16.0"
@@ -2966,12 +2966,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-jsdoc@npm:^65.8.0":
-  version: 65.8.0
-  resolution: "eslint-plugin-jsdoc@npm:65.8.0"
+"eslint-plugin-jsdoc@npm:^65.10.3":
+  version: 65.10.3
+  resolution: "eslint-plugin-jsdoc@npm:65.10.3"
   dependencies:
     "@es-joy/escodegen": "npm:^5.0.1"
-    "@es-joy/jsdoccomment": "npm:~1.2.7"
+    "@es-joy/jsdoccomment": "npm:~1.2.13"
     "@es-joy/resolve.exports": "npm:1.2.0"
     "@typescript-eslint/utils": "npm:^8.74.0"
     are-docs-informative: "npm:^0.1.1"
@@ -2992,7 +2992,7 @@ __metadata:
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10/57a40ee0a9936e0675d308c9a4d52a498b0efcb4092a6b3252a9249fe0a178591bf149711357977b425364a7640ce70a9eac3eb81a1a1cb83f517d3eec7f5055
+  checksum: 10/a5e35504464e1508918c251ddd08829cc76845118ae1fc7fb3c9477aee8727f019b2cae8c546b67d62bbbacda61ed7176b66ac7dca022c8ab438a175d0467d3b
   languageName: node
   linkType: hard
 
