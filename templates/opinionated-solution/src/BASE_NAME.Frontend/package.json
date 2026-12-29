@@ -44,7 +44,7 @@
     "stylelint-config-standard-scss": "^18.0.0",
     "typescript": "^7.0.2",
     "undici": "^8.13.1",
-    "vite": "^8.4.0",
+    "vite": "^8.4.1",
     "vite-plugin-mkcert": "^2.1.0",
     "vitest": "^5.1.2",
     "webdriverio": "^10.2.0"
