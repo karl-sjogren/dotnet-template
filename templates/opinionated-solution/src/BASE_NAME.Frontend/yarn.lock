@@ -1699,9 +1699,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vitest/eslint-plugin@npm:^1.6.28":
-  version: 1.6.28
-  resolution: "@vitest/eslint-plugin@npm:1.6.28"
+"@vitest/eslint-plugin@npm:^1.6.29":
+  version: 1.6.29
+  resolution: "@vitest/eslint-plugin@npm:1.6.29"
   dependencies:
     "@typescript-eslint/scope-manager": "npm:^8.71.2"
     "@typescript-eslint/utils": "npm:^8.71.2"
@@ -1717,7 +1717,7 @@ __metadata:
       optional: true
     vitest:
       optional: true
-  checksum: 10/22c5e4966aa2d2b78e42186770c99225ed2c79418b3d4bea46de4185210f9fc589986c9049e468748718721dd55a707cb55685bbb23dea4847e3004b007471ef
+  checksum: 10/1bad83ab2348e9b65429505185e916f5e39971abfc14e30d960c290526cdfa8de471127e1a1b8457a4560851021176a50a5eafa7d8feca2b33d3bcc57113cd7c
   languageName: node
   linkType: hard
 
@@ -1896,7 +1896,7 @@ __metadata:
     "@testing-library/dom": "npm:^10.4.2"
     "@vitest/browser": "npm:^5.1.2"
     "@vitest/coverage-v8": "npm:^5.1.2"
-    "@vitest/eslint-plugin": "npm:^1.6.28"
+    "@vitest/eslint-plugin": "npm:^1.6.29"
     "@vitest/ui": "npm:^5.1.2"
     autoprefixer: "npm:^10.7.1"
     cssnano: "npm:^10.2.0"
@@ -1905,7 +1905,7 @@ __metadata:
     eslint-plugin-jsdoc: "npm:^65.8.0"
     eslint-plugin-testing-library: "npm:^7.16.3"
     jsdom: "npm:^31.0.1"
-    jsdom-testing-mocks: "npm:^1.16.0"
+    jsdom-testing-mocks: "npm:^1.17.0"
     postcss: "npm:^8.5.35"
     postcss-scss: "npm:^4.0.9"
     rollup-plugin-copy: "npm:^3.5.0"
@@ -3799,13 +3799,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jsdom-testing-mocks@npm:^1.16.0":
-  version: 1.16.0
-  resolution: "jsdom-testing-mocks@npm:1.16.0"
+"jsdom-testing-mocks@npm:^1.17.0":
+  version: 1.17.0
+  resolution: "jsdom-testing-mocks@npm:1.17.0"
   dependencies:
     bezier-easing: "npm:^2.1.0"
     css-mediaquery: "npm:^0.1.2"
-  checksum: 10/0a5c6970a44051827648ec1e9caeb910ff9f260c58aef9e4634dfdff5fb1d402bb6ca053eca34ab3c1428a8726353a0cdcea3356d46e7e1d84afc0953a5ecac4
+  checksum: 10/b480fb01b276aee2523477c40a56b3187c7ffc65d7f666ad00711a3a643696cdc51214472d6dcf4f1cf6fa2995dd88fbc3d09bc8bb3c704afd1c7544a935137e
   languageName: node
   linkType: hard
 
