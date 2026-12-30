@@ -30,7 +30,7 @@
     "cssnano": "^10.2.0",
     "eslint": "^10.17.0",
     "eslint-plugin-compat": "^7.0.2",
-    "eslint-plugin-jsdoc": "^65.10.3",
+    "eslint-plugin-jsdoc": "^65.10.4",
     "eslint-plugin-testing-library": "^7.16.3",
     "jsdom": "^31.3.0",
     "jsdom-testing-mocks": "^1.17.0",
