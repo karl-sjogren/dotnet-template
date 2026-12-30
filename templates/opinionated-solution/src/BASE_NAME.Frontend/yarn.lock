@@ -1903,7 +1903,7 @@ __metadata:
     stylelint-config-standard: "npm:^41.1.0"
     stylelint-config-standard-scss: "npm:^18.0.0"
     typescript: "npm:^7.1.2"
-    undici: "npm:^8.13.1"
+    undici: "npm:^8.14.1"
     vite: "npm:^8.4.6"
     vite-plugin-mkcert: "npm:^2.1.0"
     vitest: "npm:^5.1.2"
@@ -5672,10 +5672,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"undici@npm:^8.13.1":
-  version: 8.13.1
-  resolution: "undici@npm:8.13.1"
-  checksum: 10/6409e6a4ee7eae5f67f97b92232ab00417db4a0af1b4bc42a13d59ebac0775534b8e340c9dfbf7ce34d4cbde349b6fd52fc95dd92a1fdf00cf951119a5aa431f
+"undici@npm:^8.14.1":
+  version: 8.14.1
+  resolution: "undici@npm:8.14.1"
+  checksum: 10/1a45107ebb486f4ed6061952b16416c5c5a2f18f117a866af7e00fc1e4b6c2a18f20f1f19785c45bd6160ffa2ac63b52495eceb64f64528e1cb70982e704f513
   languageName: node
   linkType: hard
 
