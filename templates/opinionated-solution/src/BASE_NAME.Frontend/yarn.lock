@@ -1685,9 +1685,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vitest/eslint-plugin@npm:^1.6.29":
-  version: 1.6.29
-  resolution: "@vitest/eslint-plugin@npm:1.6.29"
+"@vitest/eslint-plugin@npm:^1.6.30":
+  version: 1.6.30
+  resolution: "@vitest/eslint-plugin@npm:1.6.30"
   dependencies:
     "@typescript-eslint/scope-manager": "npm:^8.71.2"
     "@typescript-eslint/utils": "npm:^8.71.2"
@@ -1703,7 +1703,7 @@ __metadata:
       optional: true
     vitest:
       optional: true
-  checksum: 10/1bad83ab2348e9b65429505185e916f5e39971abfc14e30d960c290526cdfa8de471127e1a1b8457a4560851021176a50a5eafa7d8feca2b33d3bcc57113cd7c
+  checksum: 10/8fb719f37b028f13fc79db9f77f913c20672768d44b9740890a10296221b1d2ec73021d9426ee519bab21e023b66b11a50b0afa7de4bb39e38871cc661fc1bd5
   languageName: node
   linkType: hard
 
@@ -1877,7 +1877,7 @@ __metadata:
     "@testing-library/dom": "npm:^10.4.2"
     "@vitest/browser": "npm:^5.1.2"
     "@vitest/coverage-v8": "npm:^5.1.2"
-    "@vitest/eslint-plugin": "npm:^1.6.29"
+    "@vitest/eslint-plugin": "npm:^1.6.30"
     "@vitest/ui": "npm:^5.1.2"
     autoprefixer: "npm:^10.7.1"
     cssnano: "npm:^10.3.0"
